@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Property Rental Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Property Rental</h2>
+
+        <a href="#dashboard">Dashboard</a>
+        <a href="#add">Add Property</a>
+        <a href="#properties">View Properties</a>
+        <a href="#search">Search Property</a>
+        <a href="#rent">Rent Property</a>
+        <a href="#tenants">Tenant Details</a>
+        <a href="#return">Return Property</a>
+    </div>
+
+    <div class="main-content">
+
+        <header>
+            <h1>Property Rental Management</h1>
+            <p>Manage Your Properties Easily</p>
+        </header>
+
+        <section id="dashboard">
+          <!-- DASHBOARD BANNER -->
+    <div class="dashboard-banner">
+        <img src="images/dashboard.jpeg"
+             alt="Property Rental Management System">
+    </div>
+ <!-- WELCOME PANEL -->
+
+<div class="welcome-panel">
+    <h2>Welcome to Your Dashboard</h2>
+    <p>
+        Manage your properties, monitor rental activities
+        and keep everything organized in one place.
+    </p>
+</div>
+<!-- DASHBOARD DATE AND STATUS -->
+
+<div class="dashboard-status">
+
+    <div>
+        <h3>System Overview</h3>
+        <p>Welcome to your property management workspace</p>
+    </div>
+
+    <span class="status-label">● Dashboard Active</span>
+
+</div>
+            <h2>Dashboard Overview</h2>
+
+            <div class="cards">
+    <div class="card">
+        <h3>Total Properties</h3>
+        <p id="totalPropertiesCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Available Properties</h3>
+        <p id="availablePropertiesCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Rented Properties</h3>
+        <p id="rentedPropertiesCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Tenants</h3>
+        <p id="totalTenantsCount">0</p>
+    </div>
+</div>          <!-- PROPERTY SUMMARY -->
+
+<div class="property-summary">
+
+    <div class="summary-heading">
+        <h3>Property Summary</h3>
+        <p>Overview of your property inventory</p>
+    </div>
+
+    <div class="summary-row">
+        <span>Residential Properties</span>
+        <strong>--</strong>
+    </div>
+
+    <div class="summary-row">
+        <span>Commercial Properties</span>
+        <strong>--</strong>
+    </div>
+
+    <div class="summary-row">
+        <span>Available Properties</span>
+        <strong>--</strong>
+    </div>
+
+    <div class="summary-row">
+        <span>Rented Properties</span>
+        <strong>--</strong>
+    </div>
+
+    <p class="summary-note">
+        Property figures will be updated from the system records.
+    </p>
+
+</div>
+        </section>
+<section id="properties">
+            <h2>All Properties</h2>
+             <p class="section-subtitle">Explore and manage your property listings</p>
+
+    <div class="property-grid" id="propertyGrid">
+
+        <div class="property-card">
+           <img src="images/house.jpg"
+           class="property-photo"
+           alt="Luxury House">
+            <div class="property-info">
+                <h3>Luxury Family House</h3>
+                <p>Location: Karachi</p>
+                <p>Property ID: Sample 101</p>
+                <h4>Monthly Rent: PKR 50,000</h4>
+                <span class="available">Available</span>
+            </div>
+        </div>
+
+        <div class="property-card">
+            <img src="images/apartment.jpg"
+            class="property-photo" alt="Modern Apartment">
+            <div class="property-info">
+                <h3>Modern Apartment</h3>
+                <p>Location: Karachi</p>
+                <p>Property ID: Sample 102</p>
+                <h4>Monthly Rent: PKR 35,000</h4>
+                <span class="rented">Rented</span>
+            </div>
+        </div>
+
+        <div class="property-card">
+            <img src="images/shop.jpg"
+            class="property-photo" alt="Commercial Shop">
+            <div class="property-info">
+                <h3>Commercial Shop</h3>
+                <p>Location: Karachi</p>
+                <p>Property ID: Sample 103</p>
+                <h4>Monthly Rent: PKR 25,000</h4>
+                <span class="available">Available</span>
+            </div>
+        </div>
+
+    </div>
+        </section>
+
+
+        <section id="add">
+            <h2>Add New Property</h2>
+             <form class="property-form" id="addPropertyForm">
+
+    <label>Property ID</label>
+    <input type="number" id="propertyId" placeholder="Enter Property ID" required>
+
+    <label>Property Type</label>
+    <select id="propertyType" required>
+        <option value="">Select Property Type</option>
+        <option>House</option>
+        <option>Apartment</option>
+        <option>Shop</option>
+        <option>Office</option>
+    </select>
+
+    <label>Location</label>
+    <input type="text" id="propertyLocation" placeholder="Enter Location" required>
+
+    <label>Monthly Rent</label>
+    <input type="number" id="propertyRent" placeholder="Enter Monthly Rent" required>
+
+    <button type="submit">Add Property</button>
+
+</form>        </section>
+
+        
+        <section id="search">
+            <h2>Search Property</h2>
+             <p class="section-subtitle">
+        Find your desired property using its ID
+    </p>
+
+    <div class="search-panel">
+
+        <label>Enter Property ID</label>
+
+        <form class="search-box" id="searchPropertyForm">
+
+    <input type="number" id="searchPropertyId"
+           placeholder="Enter Property ID" required>
+
+    <button type="submit">Search Property</button>
+
+</form>
+        <div class="search-result">
+            <h3>Property Search Results</h3>
+           <p id="searchResultText">Property details will appear here.</p>        </div>
+
+    </div>
+        </section>
+
+        <section id="rent">
+            <h2>Rent Property</h2>
+            <p class="section-subtitle">
+        Complete your property rental details
+    </p>
+
+    <form class="rent-panel" id="rentPropertyForm">
+
+    <label>Property ID</label>
+    <input type="number" id="rentPropertyId"
+           placeholder="Enter Property ID" required>
+
+    <label>Tenant Name</label>
+    <input type="text" id="tenantName"
+           placeholder="Enter Tenant Name" required>
+
+    <button type="submit">Rent Property</button>
+
+    <div class="rent-result" id="rentResult">
+        Rental confirmation will appear here.
+    </div>
+
+</form>        </section>
+
+        <section id="tenants">
+            <h2>Tenant Details</h2>
+            <p class="section-subtitle">
+        View and manage registered tenants
+    </p>
+
+    <div class="tenant-panel">
+
+        <div class="tenant-header">
+            <h3>Tenant Information</h3>
+            <span class="tenant-count">Tenant Records</span>
+        </div>
+
+        <div class="tenant-info" id="tenantInfo">
+    <p><strong>Tenant Name:</strong> Details will appear here</p>
+    <p><strong>Property ID:</strong> --</p>
+    <p><strong>Property Type:</strong> --</p>
+    <p><strong>Monthly Rent:</strong> --</p>
+</div>
+    </div>
+        </section>
+
+        <section id="return">
+            <h2>Return Property</h2>
+            <p class="section-subtitle">
+        Manage property returns 
+    </p>
+
+   <form class="return-panel" id="returnPropertyForm">
+
+    <label>Property ID</label>
+    <input type="number" id="returnPropertyId"
+           placeholder="Enter Property ID" required>
+
+    <label>Tenant Name</label>
+    <input type="text" id="returnTenantName"
+           placeholder="Enter Tenant Name" required>
+
+    <button type="submit">Return Property</button>
+
+    <div class="return-result" id="returnResult">
+        Property return confirmation will appear here.
+    </div>
+
+</form>        </section>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
